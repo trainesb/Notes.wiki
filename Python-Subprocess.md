@@ -20,3 +20,13 @@ while True:
     sys.stdout.flush()
 ```
 
+# ```subprocess.check_output()```
+Returns the output of the command as a string
+
+# ```shell=True```
+The command string is interpreted as a raw shell command
+
+# To Run Command and Force Exception
+```
+subprocess.run([""], check=True)
+```
