@@ -30,3 +30,14 @@ The command string is interpreted as a raw shell command
 ```
 subprocess.run([""], check=True)
 ```
+
+# Store Output And Error Message In A String
+```
+import subprocess
+cp = subprocess.run(["ls", "-lha"], universal_newlines=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+print(cp.stdout)
+print(cp.stderr)
+print(cp.returncode)
+```
+
+If ```cp.returncode``` is ```0``` then ```stderr``` will be an empty string (no error occurred), else ```stdout``` will be the empty string (error occurred).
