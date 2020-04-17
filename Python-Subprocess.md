@@ -41,3 +41,13 @@ print(cp.returncode)
 ```
 
 If ```cp.returncode``` is ```0``` then ```stderr``` will be an empty string (no error occurred), else ```stdout``` will be the empty string (error occurred).
+
+# Multiple Commands (PIPE Commands Together)
+```
+from subprocess import Popen, PIPE
+p1 = Popen(["ls", "-lha"], stdout=PIPE)
+p2 = Popen(["grep", "foo bar"], stdin=p1.stdout, stdout=PIPE)
+p1.stdout.close()
+out = p2.communicate()[0]
+print("Out: ", out)
+```
