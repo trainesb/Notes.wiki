@@ -1,7 +1,9 @@
 # Flask-SocketIO
 
 ## Initialization
-```pip install flask-socketio```
+```
+pip install flask-socketio
+```
 
 
 ```python
