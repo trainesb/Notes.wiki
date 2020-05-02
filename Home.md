@@ -3,3 +3,5 @@
 [AT Commands](https://github.com/trainesb/Notes/wiki/AT-Commands)
 
 [Flask-SocketIO](https://github.com/trainesb/Notes/wiki/Flask-SocketIO)
+
+[Notes](https://github.com/trainesb/Notes/wiki/Notes)
