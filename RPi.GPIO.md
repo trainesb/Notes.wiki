@@ -30,3 +30,19 @@ GPIO.setup(chan_list, GPIO.OUT)
 
 ## Set Output State: `GPIO.output(channel, state)`
 ` State can be `0`/`GPIO.LOW`/`False` or `1`/`GPIO.HIGH`/`True`
+
+### Set Output State For Multiple Channels
+```
+chan_list = [11, 12]                                 # also works with tuples
+GPIO.output(chan_list, GPIO.LOW)                     # sets all to GPIO.LOW
+GPIO.output(chan_list, (GPIO.HIGH, GPIO.LOW))        # sets first HIGH and second LOW
+```
+
+## Cleanup
+1. Clean up all channels: `GPIO.cleanup()`
+2. Clean up specific channels: `GPIO.cleanup( [channel1, channel2] )`
+
+## Get Raspberry Pi Info
+1. Information about RPi: `GPIO.RPI_INFO`
+2. Get the Raspberry Pi board version: `GPIO.RPI_INFO['P1_REVISION']`
+3. Get the RPi.GPIO version: `GPIO.VERSION`
