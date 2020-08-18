@@ -18,12 +18,12 @@ _* Channel is the IO pin numbering; BOARD or BCM_
     a. Set an initial value for an output channel: `GPIO.setup(channel, GPIO.OUT, initial=GPIO.HIGH)`
 
 ### Setup Multiple Channels
-`
+```
 chan_list = [11, 12]    # add as many channels as you want!
                         # you can use tuples instead i.e.:
                         # chan_list = (11, 12)
 GPIO.setup(chan_list, GPIO.OUT)
-`
+```
 
 ## Read Input Value: `GPIO.input(channel)`
 - Return will either be `0`/`GPIO.LOW`/`False` or `1`/`GPIO,HIGH`/`True`
