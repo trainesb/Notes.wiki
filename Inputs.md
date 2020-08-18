@@ -49,7 +49,10 @@ GPIO.add_event_callback(channel, my_callback_two)
 **4. Switch Debounce**
 - Callbacks may be called more then once due to _switch bounce_. To fix _switch bounce_ you can:
 a. Add a 0.1uF capacitor across the switch
-b. Software debouncing: `GPIO.add_event_detect(channel, GPIO.RISING, callback=my_callback, bouncetime=200)` or `GPIO.add_event_callback(channel, my_callback, bouncetime=200)`
+b. Software debouncing: 
+```GPIO.add_event_detect(channel, GPIO.RISING, callback=my_callback, bouncetime=200)``` 
+or,
+ ```GPIO.add_event_callback(channel, my_callback, bouncetime=200)```
 c. A combination of both
 
 **5. Remove Event Detection** - `GPIO.remove_event_detect(channel)`
