@@ -1,5 +1,3 @@
-# Module Basics
-
 ## Import
 `import RPi.GPIO as GPIO`
 
