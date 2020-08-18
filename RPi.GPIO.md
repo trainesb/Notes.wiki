@@ -1,2 +1,3 @@
 - [Module Basics](https://github.com/trainesb/Notes/wiki/Module-Basics)
 - [Inputs](https://github.com/trainesb/Notes/wiki/Inputs)
+- [PWM](https://github.com/trainesb/Notes/wiki/PWM)
