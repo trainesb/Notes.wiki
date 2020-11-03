@@ -9,7 +9,8 @@
 * **FixedUpdate():** Framerate-independent update, for physics.
 
 ## Debugging
-`void DebugExample() {
+```
+void DebugExample() {
     // Prints messages to the unity console
     Debug.Log("This is a normal log message");
     Debug.LogWarning("This is warning message");
@@ -19,4 +20,5 @@
     Debug.LogFormat("Current Time: {0}", Time.time);
     Debug.LogWarningFormat("Time Since Last Frame: {0}", Time.deltaTime)
     Debug.LogErrorFormat("Time Scale: {0}", Time.timeScale);
-}`
+}
+```
