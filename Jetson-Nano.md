@@ -13,3 +13,11 @@ make check
 sudo make install
 sudo ldconfig
 ```
+
+## Rotate Display (Landscape/Portrait)
+```
+export DISPLAY=:1
+xrandr -o left
+# Alternately, without setting DISPLAY in the environment:
+DISPLAY=:1 xrandr -o left
+```
