@@ -1,6 +1,6 @@
 # Setup
 
-## Setup Swapfile:
+## 1. Setup Swapfile:
 ```
 sudo fallocate -l 2G /swapfile
 sudo chmod 600 /swapfile
@@ -11,29 +11,13 @@ sudo cp /etc/fstab /etc/fstab.bak
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 ```
 
-## Lock Jetson Nano in Max Frequency & Power ModeL
+## 2. Lock Jetson Nano in Max Frequency & Power ModeL
 ```
 sudo jetson_clocks
 sudo nvpmodel -m 0
 ```
 
-## Set Python3 As Default:
-```
-echo "export PATH=$PATH:/$HOME/.local/bin" >> ~/.bashrc
-echo "alias python=python3" >> ~/.bashrc
-echo "alias pip=pip3" >> ~/.bashrc
-source ~/.bashrc
-```
-
-## Adding CUDA To PATH
-```
-echo "export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}" >> ~/.bashrc
-echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
-source ~/.bashrc
-nvcc -V
-```
-
-## Install Tensorflow
+## 3. Install Tensorflow
 ```
 sudo apt update
 sudo apt install libhdf5-serial-dev hdf5-tools libhdf5-dev 
@@ -45,7 +29,23 @@ sudo pip3 install -U keras_applications==1.0.8 gast==0.2.2 futures protobuf pybi
 sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow
 ```
 
-## Install Protobuf
+## 4. Set Python3 As Default:
+```
+echo "export PATH=$PATH:/$HOME/.local/bin" >> ~/.bashrc
+echo "alias python=python3" >> ~/.bashrc
+echo "alias pip=pip3" >> ~/.bashrc
+source ~/.bashrc
+```
+
+## 5. Adding CUDA To PATH
+```
+echo "export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}" >> ~/.bashrc
+echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
+source ~/.bashrc
+nvcc -V
+```
+
+## 6. Install Protobuf
 ```
 sudo apt-get install autoconf automake libtool curl make g++ unzip
 wget https://github.com/google/protobuf/releases/download/v3.5.0/protobuf-cpp-3.5.0.tar.gz
@@ -59,15 +59,7 @@ sudo make install
 sudo ldconfig
 ```
 
-## Rotate Display (Landscape/Portrait)
-```
-export DISPLAY=:1
-xrandr -o left
-# Alternately, without setting DISPLAY in the environment:
-DISPLAY=:1 xrandr -o left
-```
-
-## Install nodejs and npm:
+## 7. Install nodejs and npm:
 ```
 wget https://nodejs.org/dist/v12.13.0/node-v12.13.0-linux-arm64.tar.xz
 tar -xJf node-v12.13.0-linux-arm64.tar.xz
@@ -75,4 +67,12 @@ cd node-v12.13.0-linux-arm64
 sudo cp -R * /usr/local/
 node -v
 npm -v
+```
+
+# Rotate Display (Landscape/Portrait)
+```
+export DISPLAY=:1
+xrandr -o left
+# Alternately, without setting DISPLAY in the environment:
+DISPLAY=:1 xrandr -o left
 ```
