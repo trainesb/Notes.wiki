@@ -1,5 +1,12 @@
-# Setup
+# Rotate Display (Landscape/Portrait)
+```
+export DISPLAY=:1
+xrandr -o left
+# Alternately, without setting DISPLAY in the environment:
+DISPLAY=:1 xrandr -o left
+```
 
+# Setup
 ## 1. Setup Swapfile:
 ```
 sudo fallocate -l 2G /swapfile
@@ -67,12 +74,4 @@ cd node-v12.13.0-linux-arm64
 sudo cp -R * /usr/local/
 node -v
 npm -v
-```
-
-# Rotate Display (Landscape/Portrait)
-```
-export DISPLAY=:1
-xrandr -o left
-# Alternately, without setting DISPLAY in the environment:
-DISPLAY=:1 xrandr -o left
 ```
