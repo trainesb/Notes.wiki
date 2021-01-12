@@ -7,3 +7,5 @@
 [Notes](https://github.com/trainesb/Notes/wiki/Notes)
 
 [Unity](https://github.com/trainesb/Notes/wiki/Unity)
+
+[Jetson Nano](https://github.com/trainesb/Notes/wiki/Jetson-Nano)
