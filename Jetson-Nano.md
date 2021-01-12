@@ -66,3 +66,13 @@ xrandr -o left
 # Alternately, without setting DISPLAY in the environment:
 DISPLAY=:1 xrandr -o left
 ```
+
+## Install nodejs and npm:
+```
+wget https://nodejs.org/dist/v12.13.0/node-v12.13.0-linux-arm64.tar.xz
+tar -xJf node-v12.13.0-linux-arm64.tar.xz
+cd node-v12.13.0-linux-arm64
+sudo cp -R * /usr/local/
+node -v
+npm -v
+```
