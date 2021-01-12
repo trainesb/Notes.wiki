@@ -1,13 +1,37 @@
 # Setup
 
+## Setup Swapfile:
+```
+sudo fallocate -l 2G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+sudo swapon --show
+sudo cp /etc/fstab /etc/fstab.bak
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+```
+
+## Lock Jetson Nano in Max Frequency & Power ModeL
+```
+sudo jetson_clocks
+sudo nvpmodel -m 0
+```
+
+## Set Python3 As Default:
+```
+echo "export PATH=$PATH:/$HOME/.local/bin" >> ~/.bashrc
+echo "alias python=python3" >> ~/.bashrc
+echo "alias pip=pip3" >> ~/.bashrc
+source ~/.bashrc
+```
+
 ## Adding CUDA To PATH
-- At the bottom of `~/.bashrc` add the following:
 ```
-export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}
-export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+echo "export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}" >> ~/.bashrc
+echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
+source ~/.bashrc
+nvcc -V
 ```
-- Update `~/.bashrc`: `source ~/.bashrc`
-- Test With: `nvcc -V`
 
 ## Install Tensorflow
 ```
