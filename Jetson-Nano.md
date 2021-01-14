@@ -75,3 +75,22 @@ sudo cp -R * /usr/local/
 node -v
 npm -v
 ```
+
+# Install Tensorflow Object Detection
+
+```
+git clone https://github.com/tensorflow/models.git
+sudo apt-get install -qq protobuf-compiler python-pil python-lxml python-tk
+pip install -q Cython contextlib2 pillow lxml matplotlib
+pip install -q pycocotools
+cd /models/research
+protoc object_detection/protos/*.proto --python_out=.
+```
+
+## In python Files:
+```
+import os
+import sys
+os.environ['PYTHONPATH'] += ':/content/models/research/:/content/models/research/slim/'
+sys.path.append("/content/models/research/slim/")
+```
