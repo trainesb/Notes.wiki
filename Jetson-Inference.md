@@ -5,23 +5,18 @@
 
 ```
 ‣ test/
-	• background/
-	• brontosaurus/
-	• tree/
-	• triceratops/
-	• velociraptor/
+	• image01.jpg
+	• image02.jpg
+	• image03.jpg
 ‣ train/
-	• background/
-	• brontosaurus/
-	• tree/
-	• triceratops/
- 	• velociraptor/
+	• image04.jpg
+	• image05.jpg
+	• image06.jpg
 ‣ validation/
-	• background/
-	• brontosaurus/
-	• tree/
-	• triceratops/
-	• velociraptor/
+	• image07.jpg
+	• image08.jpg
+	• image09.jpg
+
 ‣ class-descriptions-boxable.csv
 ‣ sub-test-annotations-bbox.csv
 ‣ sub-train-annotations-bbox.csv
