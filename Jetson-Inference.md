@@ -30,3 +30,17 @@
 ‣ train-annotations-bbox.csv
 ‣ validation-annotations-bbox.csv
 ```
+
+- `class-descriptions-boxable.csv`:
+
+- `sub-test-annotations-bbox.csv`:
+
+- `sub-train-annotations-bbox.csv`:
+
+- `sub-validation-annotations-bbox.csv`:
+
+- `test-annotations-bbox.csv`:
+
+- `train-annotations-bbox.csv`:
+
+- `validation-annotations-bbox.csv`:
