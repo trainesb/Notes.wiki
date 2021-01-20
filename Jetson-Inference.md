@@ -1,8 +1,9 @@
 # Jetson-Inference Custom Training
 
 ## Object Detection
-### Data Format: PASCAL VOC
-
+### Data Format: 
+    1) PASCAL VOC
+    2) Open Images
 ```
 ‣ test/
 	• image01.jpg
@@ -68,3 +69,6 @@ ImageID,Source,LabelName,Confidence,XMin,XMax,YMin,YMax,IsOccluded,IsTruncated,I
 0000c64e1253d68f,freeform,/m/0k4j,1,0.016515,0.268228,0.299368,0.462906,1,0,0,0,0
 0000c64e1253d68f,freeform,/m/0k4j,1,0.481498,0.904376,0.232029,0.489017,1,0,0,0,0
 ```
+
+### Train
+- Train with data format VOC `python3 train_ssd.py --dataset-type=voc --data=data/datadir --model-dir=models/datadir --batches=4 --epochs=30`
