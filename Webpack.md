@@ -5,6 +5,7 @@
 2. Babel: `npm i @babel/core @babel/preset-env @babel/preset-react babel-loader --save-dev`
 3. Webpack Dev Server: `npm i webpack-dev-server --save-dev`
 4. MiniCssExtractPlugin: `npm i mini-css-extract-plugin css-loader`
+5. PostCSS: `npm i postcss-loader`
 
 ## `Webpack.config.js` Options:
 1. `entry`: React app entry point (`./src/index.js`)
