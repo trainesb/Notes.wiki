@@ -4,9 +4,11 @@
 1. Webpack: `npm i webpack webpack-cli --save-dev`
 2. Babel: `npm i @babel/core @babel/preset-env @babel/preset-react babel-loader --save-dev`
 3. Webpack Dev Server: `npm i webpack-dev-server --save-dev`
-4. MiniCssExtractPlugin: `npm i mini-css-extract-plugin css-loader`
-5. PostCSS: `npm i postcss-loader`
-6. AutoPrefixer: `npm install autoprefixer`
+4. MiniCssExtractPlugin: `npm i mini-css-extract-plugin css-loader --save-dev`
+5. PostCSS: `npm i postcss-loader --save-dev`
+6. AutoPrefixer: `npm install autoprefixer --save-dev`
+7. ESLint: `npm i eslint-loader babel-eslint --save-dev`
+    - `npx install-peerdeps --dev eslint-config-airbnb`
 
 ## `Webpack.config.js` Options:
 1. `entry`: React app entry point (`./src/index.js`)
