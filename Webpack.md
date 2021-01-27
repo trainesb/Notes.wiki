@@ -6,6 +6,7 @@
 3. Webpack Dev Server: `npm i webpack-dev-server --save-dev`
 4. MiniCssExtractPlugin: `npm i mini-css-extract-plugin css-loader`
 5. PostCSS: `npm i postcss-loader`
+6. AutoPrefixer: `npm install autoprefixer`
 
 ## `Webpack.config.js` Options:
 1. `entry`: React app entry point (`./src/index.js`)
