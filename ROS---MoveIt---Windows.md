@@ -9,7 +9,7 @@ choco upgrade ros-melodic-moveit -y --execution-timeout=0
 
 # Create MoveIt Workspace
 
-`
+```
 :: activate ROS environment
 c:\opt\ros\melodic\x64\setup.bat
 
@@ -24,6 +24,6 @@ git clone https://github.com/frankaemika/franka_ros-release -b release/kinetic/f
 :: build packages
 cd c:\moveit_ws
 catkin_make
-`
+```
 
 # Activate Workspace: `C:\moveit_ws\devel\setup.bat`
