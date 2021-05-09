@@ -26,4 +26,6 @@ cd c:\moveit_ws
 catkin_make
 ```
 
-# Activate Workspace: `C:\moveit_ws\devel\setup.bat`
+# Activate Workspace: 
+
+`C:\moveit_ws\devel\setup.bat`
