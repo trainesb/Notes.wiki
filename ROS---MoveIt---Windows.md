@@ -1,4 +1,6 @@
 
-[Install ROS Melodic Instructions](https://github.com/trainesb/Notes/wiki/ROS-Melodic-Install)
+1. [Install ROS Melodic Instructions](https://github.com/trainesb/Notes/wiki/ROS-Melodic-Install)
 
-[Custom URDF Tutorial](https://github.com/trainesb/Notes/wiki/Custom-URDF-Tutorial)
+2. [Custom URDF Tutorial](https://github.com/trainesb/Notes/wiki/Custom-URDF-Tutorial)
+
+3. [MoveIt Setup Assistant]()
