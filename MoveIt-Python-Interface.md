@@ -78,3 +78,25 @@ print("")
 `roslaunch package_name_config demo.launch rviz_tutorial:=true`
 - Launch Talker
 `rosrun package_name_config scripts\pyInterface.py`
+
+## Planning to a Joint Goal
+- `tau=2*pi`
+
+```
+# We get the joint values from the group and change some of the values:
+joint_goal = move_group.get_current_joint_values()
+joint_goal[0] = 0
+joint_goal[1] = -tau/8
+joint_goal[2] = 0
+joint_goal[3] = -tau/4
+joint_goal[4] = 0
+joint_goal[5] = tau/6  # 1/6 of a turn
+joint_goal[6] = 0
+
+# The go command can be called with joint values, poses, or without any
+# parameters if you have already set the pose or joint target for the group
+move_group.go(joint_goal, wait=True)
+
+# Calling ``stop()`` ensures that there is no residual movement
+move_group.stop()
+```
