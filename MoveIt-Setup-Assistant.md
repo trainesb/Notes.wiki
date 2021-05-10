@@ -18,10 +18,21 @@
 ## 4. Add Planning Groups
 - Planning Groups are used to define different parts of the robot, like the arm or end-effector, and is later used for the path-planning and motion-planning.
 - Select _Planning Groups_ then click _Add Group_
-  ### A. Add The Arm Group
+
+  ### Add The Arm Group
   - Enter group name as `manipulator`
   - For the kinematics solver choose `ur_kinematics/UR5KinematicsPlugin`
   - Let everything else stay the same
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_04.jpg)
   - Click _Add Kin. Chain_ then _Expand All_
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_05.jpg)
   - For _Base Link_ select `base_link`, and for _Tip Link_ select `end-effector`
   - Select `Save`
+
+  ### Add The Gripper Group
+  - Enter group name as `gripper`
+  - Let everything else stay the same
+  - Click _Add Links_
+  - Choose `end-effector` and `end-effector_link`, then select the _>_ arrow to add them
+  - Select `Save`
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_06.jpg)
