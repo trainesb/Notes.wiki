@@ -11,7 +11,7 @@ catkin_make
 catkin_create_pkg package_name
 `
 
-## 3. Add The Following To `C:\moveit_ws\src\package_name\package.xml`
+## 3. Add To `C:\moveit_ws\src\package_name\package.xml`
 
 Add the following after `<buildtool_depend>catkin</buildtool_depend>`
 
@@ -153,5 +153,53 @@ In the `C:\moveit_ws\src\package_name\urdf` folder create a new file called `pac
     <origin rpy="0 0 0" xyz="0 0 .165" />
   </joint>
 </robot>
+```
+
+## 7. Create The URDF
+`rosrun xacro xacro -o package_name.urdf package_name.xacro`
+
+## 8. Check URDF
+`check_urdf package_name.urdf`
+
+## 9. Copy Boilerplate From `urdf_tutorial`
 
 ```
+roscd urdf_tutorial
+cp rviz\urdf.rviz C:\moveit_ws\src\package_name\rviz\
+cp launch\display.launch C:\moveit_ws\src\package_name\launch\
+cd C:\moveit_ws
+```
+
+## 10. Edit `C:\moveit_ws\src\package_name\launch\display.launch`
+
+Change the 2 args tags with `name="model"` and `name="rvizconfig"`
+
+```
+<launch>
+
+  <arg name="model" default="$(find package_name)/urdf/arm.urdf"/>
+  <arg name="gui" default="true" />
+  <arg name="rvizconfig" default="$(find package_name)/rviz/urdf.rviz" />
+
+  <param name="robot_description" command="$(find xacro)/xacro --inorder $(arg model)" />
+  <param name="use_gui" value="$(arg gui)"/>
+
+  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher" />
+  <node name="robot_state_publisher" pkg="robot_state_publisher" type="state_publisher" />
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(arg rvizconfig)" required="true" />
+
+</launch>
+
+```
+
+## 11. Source The Package In Workspace
+
+```
+cd C:\moveit_ws
+catkin_make
+devel\setup.bat
+```
+
+## 12. View URDF in RViz
+
+`roslaunch package_name display.launch`
