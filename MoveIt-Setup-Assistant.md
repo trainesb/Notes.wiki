@@ -8,5 +8,9 @@
 
 ## 3. Add Virtual Joints
  - Virtual Joints are used to secure your URDF to the world 
+ - Select _Virtual Joints_ tab and click _Add Virtual Joint_
+   - Set the Name to `virtual_joint`
+   - Set child link and parent name to `world`
+   - Lastly set Joint Type to `fixed` then click _Save_
 
 ![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_02.jpg)
