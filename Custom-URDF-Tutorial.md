@@ -15,7 +15,7 @@ catkin_create_pkg package_name
 
 Add the following after `<buildtool_depend>catkin</buildtool_depend>`
 
-'''
+```
 <buildtool_depend>catkin</buildtool_depend>
 <test_depend>roslaunch</test_depend>
 <build_export_depend>joint_state_publisher</build_export_depend>
@@ -26,7 +26,7 @@ Add the following after `<buildtool_depend>catkin</buildtool_depend>`
 <exec_depend>robot_state_publisher</exec_depend>
 <exec_depend>rviz</exec_depend>
 <exec_depend>xacro</exec_depend>
-'''
+
 
 ## 4. Create The Following New Folders
 
