@@ -72,3 +72,9 @@ print("============ Printing robot state")
 print(robot.get_current_state())
 print("")
 ```
+
+## Run RViz & Talker
+- Launch RViz
+`roslaunch package_name_config demo.launch rviz_tutorial:=true`
+- Launch Talker
+`rosrun package_name_config scripts\pyInterface.py`
