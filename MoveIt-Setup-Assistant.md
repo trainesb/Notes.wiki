@@ -36,3 +36,36 @@
   - Choose `end-effector` and `end-effector_link`, then select the _>_ arrow to add them
   - Select `Save`
 ![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_06.jpg)
+
+## 5. Add Robot Pose
+- Select _Robot Poses_ tab and then _Add Pose_
+   - Name the position `Default`, then click _Save_
+
+## 6. End Effectors
+- Select _End Effectors_ tab then click _Add End Effector_
+   - Enter `end-effector` in the _End Effector Name_ field, and select `end-effector` as the _End Effector Group_
+   - For the _Parent Link_ field select the parent of the `end-effector`
+   - Leave _Parent Group_ empty
+   - Click _Save_
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_08.jpg)
+
+## 7. Add Passive Joints
+- Skip
+
+## 8. Author Info
+- Select _Author Information_ tab
+   - Put your name in the _Name_ field
+   - Put your email address in the _Email Address_ field
+
+## 9. Generate Config Files
+- Select _Configuration Files_ tab
+   - Click _Browse_, then create and _Choose_ the folder `C:\moveit_ws\src\package_name_moveit_config`
+   - Click _Generate Package_, and the assistant will generate everything you need
+
+## 10. Start New MoveIt Model
+```
+cd C:\moveit_ws
+catkin_make
+devel\setup.bat
+roslaunch package_name_moveit_config demo.launch rviz_tutorial:=true
+```
