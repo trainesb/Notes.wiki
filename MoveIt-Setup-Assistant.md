@@ -61,6 +61,7 @@
 - Select _Configuration Files_ tab
    - Click _Browse_, then create and _Choose_ the folder `C:\moveit_ws\src\package_name_moveit_config`
    - Click _Generate Package_, and the assistant will generate everything you need
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_09.jpg)
 
 ## 10. Start New MoveIt Model
 ```
@@ -69,3 +70,4 @@ catkin_make
 devel\setup.bat
 roslaunch package_name_moveit_config demo.launch rviz_tutorial:=true
 ```
+![](https://gramaziokohler.github.io/compas_fab/latest/_images/08_ros_create_moveit_package_10.jpg)
